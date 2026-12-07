@@ -1,0 +1,15 @@
+$kind: http-request
+name: localhost:3000/notes
+description: ""
+url: localhost:3000/notes
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\":\"test_title_4\",\r
+
+    \    \"description\":\"test_description_4\"\r
+
+    }"
+order: 2000
